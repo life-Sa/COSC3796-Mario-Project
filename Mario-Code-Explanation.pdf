@@ -1,0 +1,66 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3755 >>
+stream
+BT 0.10 0.27 0.42 rg /F2 23 Tf 1 0 0 1 54 749 Tm (How the Mario game and screenshot viewer) Tj ET
+BT 0.10 0.27 0.42 rg /F2 23 Tf 1 0 0 1 54 717.26 Tm (work) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 680.52 Tm (Sajeewan Shanmugasundaram) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 660.34 Tm (The project combines a Pygame platform game with a browser page that displays the latest desktop) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 645.1600000000001 Tm (screenshot. The game and viewer update independently, so the game can keep accepting keyboard) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 629.9800000000001 Tm (input between captures.) Tj ET
+BT 0.10 0.27 0.42 rg /F2 16 Tf 1 0 0 1 54 601.8000000000002 Tm (Starting and playing the game) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 574.7200000000001 Tm (In the packaged Windows application, main.py starts the viewer in a separate background process,) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 559.5400000000002 Tm (then calls the game entry point in source/main.py. The game creates a controller and registers states) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 544.3600000000002 Tm (for the main menu, loading screen, level, game over and timeout. It begins in the menu. The active) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 529.1800000000003 Tm (state determines how the game handles input and what it draws.) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 509.00000000000034 Tm (JSON level files describe where objects such as pipes, bricks and enemies appear. This lets the same) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 493.82000000000033 Tm (game logic load different layouts. The arrow keys move the player, A jumps and S runs or fires when) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 478.6400000000003 Tm (the player has that ability.) Tj ET
+BT 0.10 0.27 0.42 rg /F2 16 Tf 1 0 0 1 54 450.4600000000003 Tm (From a capture to a browser image) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 423.38000000000034 Tm (screenshot_server.py captures all connected displays, encodes the image as a PNG and keeps the) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 408.20000000000033 Tm (latest image in memory. A lock lets the capture thread replace the stored image while the HTTP) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 393.0200000000003 Tm (handler serves a complete frame. The server listens on the local computer at 127.0.0.1:8000.) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 372.8400000000003 Tm (The browser requests the image every second. The capture thread waits 15 seconds between) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 357.6600000000003 Tm (captures, so several requests can return the same frame. Before the first image is ready, the image) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 342.4800000000003 Tm (request returns HTTP 404. The time displayed on the page records when the browser loaded the) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 327.3000000000003 Tm (image.) Tj ET
+BT 0.10 0.27 0.42 rg /F2 16 Tf 1 0 0 1 54 299.1200000000003 Tm (Capture scope and storage) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 272.0400000000003 Tm (The packaged launcher starts desktop capture without a visible prompt. Closing the game does not) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 256.8600000000003 Tm (explicitly stop the separate viewer process. The viewer keeps one frame in memory. A separate utility,) Tj ET
+BT 0.12 0.16 0.20 rg /F1 11 Tf 1 0 0 1 54 241.6800000000003 Tm (screenshot_saver.py, writes timestamped images to its own folder when run independently.) Tj ET
+BT 0.10 0.27 0.42 rg /F1 11 Tf 1 0 0 1 54 221.50000000000028 Tm (Watch the 4-minute project demonstration on YouTube) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [53 219.50000000000028 360 233.50000000000028] /Border [0 0 0] /A << /S /URI /URI (https://youtu.be/OUMrxJr0Jhc) >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000267 00000 n 
+0000000337 00000 n 
+0000000412 00000 n 
+0000004219 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4390
+%%EOF
